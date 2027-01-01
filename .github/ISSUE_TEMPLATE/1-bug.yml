@@ -1,0 +1,32 @@
+name: Report a bug
+description: Something does not work the way it should.
+title: "Bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this page.** Please leave out member names, addresses, phone numbers and share files. Cover them up in pictures too.
+  - type: input
+    id: version
+    attributes:
+      label: QND Net Control version
+      description: It is under Help > About.
+      placeholder: 1.0.0
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      description: Press the Windows key + R, type winver, and press Enter.
+      placeholder: Windows 11, version 24H2
+    validations:
+      required: true
+  - type: textarea
+    id: happened
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what did you see instead? A picture helps; paste it here.
+    validations:
+      required: true
